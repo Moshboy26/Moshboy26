@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋 I'm Moshood
 
-<!--
-**Moshboy26/Moshboy26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate **UI/UX Designer** and **Frontend Developer** — turning ideas into clean, responsive web experiences.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 Portfolio
+🎯 I recently launched my personal portfolio:  
+[🔗 Visit my website](moshood-liameed-12b645253)
+
+It showcases my latest work, design process, and what I bring to the table.
+
+---
+
+### 🚀 Skills & Tools
+- 💡 UI/UX Design — Figma
+- 🌐 HTML, CSS, JavaScript
+- ⚛️ React.js (basics)
+- 🎯 Responsive Design & Mobile-first Thinking
+
+---
+
+### 🤝 I'm Open To
+- Internships
+- Freelance Gigs
+- Design Collaborations
+- Mentorship Opportunities
+
+---
+
+### 📫 Let’s Connect
+- 💼 LinkedIn: [linkedin.com/in/yourname](www.linkedin.com/in/moshood-liameed-12b645253)
+- 📧 Email: liameedmoshood@gmail.com
+
+Let’s build something great together 🚀
+
