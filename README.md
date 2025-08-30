@@ -29,7 +29,7 @@ It showcases my latest work, design process, and what I bring to the table.
 ---
 
 ### 📫 Let’s Connect
-- 💼 LinkedIn: [linkedin.com/in/yourname](www.linkedin.com/in/moshood-liameed-12b645253)
+- 💼 LinkedIn: [linkedin.com/in/Moshood-liameed](www.linkedin.com/in/moshood-liameed-12b645253)
 - 📧 Email: liameedmoshood@gmail.com
 
 Let’s build something great together 🚀
